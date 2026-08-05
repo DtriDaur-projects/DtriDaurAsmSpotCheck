@@ -1,0 +1,37 @@
+assemblies:
+  daur:
+    scaffolded: [../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/assembly/final/daur/daur_genome.nonPanSN.fasta]
+    #primary_non_y: [../DtriDaurPBAsm/results/assembly/ygs/daur/non_y.fasta]
+    #primary_y: [../DtriDaurPBAsm/results/assembly/ygs/daur/y_linked.fasta]
+    #hap1: [../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/assembly/hifiasm/daur/asm.hic.hap1.p_ctg.fasta]
+    #hap2: [../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/assembly/hifiasm/daur/asm.hic.hap2.p_ctg.fasta]
+    purged_non_y_1:
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/NY1/daur/purged.artefacts.fasta
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/NY1/daur/purged.haplotigs.fasta
+    purged_non_y_f:
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/NYF/daur/purged.artefacts.fasta
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/NYF/daur/purged.haplotigs.fasta
+    purged_y_1:
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/Y/daur/purged.artefacts.fasta
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/Y/daur/purged.haplotigs.fasta
+    purged_y_f:
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/YF/daur/purged.artefacts.fasta 
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/YF/daur/purged.haplotigs.fasta
+  dtri:
+    scaffolded: [../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/assembly/final/dtri/dtri_genome.nonPanSN.fasta]
+    #primary_non_y: [../DtriDaurPBAsm/results/assembly/ygs/dtri/non_y.fasta]
+    #primary_y: [../DtriDaurPBAsm/results/assembly/ygs/dtri/y_linked.fasta]
+    #hap1: [../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/assembly/hifiasm/dtri/asm.hic.hap1.p_ctg.fasta]
+    #hap2: [../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/assembly/hifiasm/dtri/asm.hic.hap2.p_ctg.fasta]
+    purged_non_y_1:
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/NY1/dtri/purged.artefacts.fasta
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/NY1/dtri/purged.haplotigs.fasta
+    purged_non_y_f:
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/NYF/dtri/purged.artefacts.fasta
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/NYF/dtri/purged.haplotigs.fasta
+    purged_y_1:
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/Y/dtri/purged.artefacts.fasta
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/Y/dtri/purged.haplotigs.fasta
+    purged_y_f:
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/YF/dtri/purged.artefacts.fasta 
+      - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/YF/dtri/purged.haplotigs.fasta

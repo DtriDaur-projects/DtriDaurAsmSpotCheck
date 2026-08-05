@@ -1,0 +1,15 @@
+configfile: "config/config.yaml"
+
+include: "rules/process_input_asms.smk"
+include: "rules/miniprot.smk"
+include: "rules/erroneous_purges.smk"
+include: "rules/new_asm_version.smk"
+
+rule all:
+    input:
+        collect(rules.get_representative_miniprot_hit.output, species=config.get("assemblies"), assembly=config.get("assemblies").get("daur")),
+        collect(rules.extract_erroneously_purged.output,species=config.get("assemblies"),assembly=["purged_non_y_1","purged_non_y_f","purged_y_1","purged_y_f"]),
+        collect(rules.combine_erroneously_purged_per_species.output,species=config.get("assemblies")),
+        collect(rules.minigraph_erroneously_purged_vs_scaffolded.output,species=config.get("assemblies")),
+        collect(rules.minimap2_erroneously_purged_vs_scaffolded.output,species=config.get("assemblies")),
+        collect(rules.combine_erroneously_purged_and_scaffolded.output,species=["daur","dtri"]),
