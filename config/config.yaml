@@ -35,3 +35,20 @@ assemblies:
     purged_y_f:
       - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/YF/dtri/purged.artefacts.fasta 
       - ../DtriDaurPBAsm/results/assembly/purge_haplotigs/YF/dtri/purged.haplotigs.fasta
+
+hifi:
+  daur: ../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/hifi/daur.keepers.filt.fastq.gz
+  dtri: ../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/hifi/dtri.keepers.filt.fastq.gz
+
+
+PRIOR_ASSEMBLIES_FOR_QUAST:
+  daur: 
+    ref: ../../resources/GCA_051940825.1_ASM5194082v1_genomic.fna
+    primary: ../DtriDaurPBAsm/results/assembly/hifiasm/daur/asm.hic.p_ctg.fasta
+    hap1: ../DtriDaurPBAsm/results/assembly/hifiasm/daur/asm.hic.hap1.p_ctg.fasta
+    hap2: ../DtriDaurPBAsm/results/assembly/hifiasm/daur/asm.hic.hap2.p_ctg.fasta
+  dtri: 
+    ref: ../../resources/GCA_014170255.2_RU_Dtri_1.1_genomic.fna
+    primary: ../DtriDaurPBAsm/results/assembly/hifiasm/dtri/asm.hic.p_ctg.fasta
+    hap1: ../DtriDaurPBAsm/results/assembly/hifiasm/dtri/asm.hic.hap1.p_ctg.fasta
+    hap2: ../DtriDaurPBAsm/results/assembly/hifiasm/dtri/asm.hic.hap2.p_ctg.fasta

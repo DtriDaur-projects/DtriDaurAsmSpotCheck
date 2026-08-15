@@ -30,7 +30,7 @@ rule combine_erroneously_purged_per_species:
         y = lambda wc: collect(rules.extract_erroneously_purged.output.fa,species=wc.species,assembly=["purged_y_1","purged_y_f"]),
         non_y = lambda wc: collect(rules.extract_erroneously_purged.output.fa,species=wc.species,assembly=["purged_non_y_1","purged_non_y_f"]),
     output:
-        fa = "results/erroneous_purges/{species}.all.erroneously-purged.fasta"
+        fa = "results/erroneous_purges/{species}.all.erroneously-purged.fasta",
     shell:
         """
         seqkit replace -p "^" -r "Y_" {input.y} > {output.fa}
