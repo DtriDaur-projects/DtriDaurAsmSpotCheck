@@ -40,6 +40,14 @@ hifi:
   daur: ../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/hifi/daur.keepers.filt.fastq.gz
   dtri: ../DtriDaurPBAsm/results/DtriDaurPBAsm_bundle/hifi/dtri.keepers.filt.fastq.gz
 
+fem_ont:
+  daur: ../../resources/auraria_both_runs.fastq
+  dtri: ../../resources/SRR11780659_1.fastq.gz
+
+
+mm2_args: 
+  hifi: "-x map-hifi --score-N=0"
+  fem_ont: "-x map-hifi --score-N=0"
 
 PRIOR_ASSEMBLIES_FOR_QUAST:
   daur: 

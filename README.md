@@ -36,5 +36,5 @@ pixi shell
 ```
 pixi shell
 
-snakemake --executor slurm --default-resources slurm_partition=main-redhat --jobs 100 --latency-wait 12 -kpn
+snakemake --executor slurm --default-resources slurm_partition=genetics_1 --jobs 100 --latency-wait 12 -kpn
 ```

@@ -5,6 +5,8 @@ include: "rules/miniprot.smk"
 include: "rules/erroneous_purges.smk"
 include: "rules/new_asm_version.smk"
 include: "rules/quast.smk"
+include: "rules/minimap2.smk"
+include: "rules/whokaryote.smk"
 
 rule all:
     input:
@@ -15,3 +17,5 @@ rule all:
         collect(rules.minimap2_erroneously_purged_vs_scaffolded.output,species=config.get("assemblies")),
         collect(rules.combine_erroneously_purged_and_scaffolded.output,species=["daur","dtri"]),
         collect(rules.quast_lg.output,species=["daur","dtri"]),
+        collect(rules.mosdepth_for_mf_coverage.output,species=["daur","dtri"],library=["hifi","fem_ont"]),
+        collect(rules.whokaryote.output,species=["daur","dtri"]),
