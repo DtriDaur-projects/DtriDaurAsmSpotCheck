@@ -37,22 +37,22 @@ rule combine_erroneously_purged_per_species:
         cat {input.non_y} >> {output.fa}
         """
 
-rule minigraph_erroneously_purged_vs_scaffolded:
-    input:
-        scaffolded = lambda wc: collect(rules.combine_and_index_multipart_asms.output.fa,species=wc.species,assembly="scaffolded"),
-        purged = rules.combine_erroneously_purged_per_species.output.fa,
-    resources:
-        mem_mb=64000,
-        cpus_per_task=12,
-        runtime=10,
-    threads:
-        12
-    output:
-        gfa = "results/erroneous_purges/{species}.all.erroneously-purged.vs_scaffolded.gfa",
-    shell:
-        """
-        minigraph -cxggs -N1 -t{threads} {input.scaffolded} {input.purged} > {output.gfa}
-        """
+# rule minigraph_erroneously_purged_vs_scaffolded:
+#     input:
+#         scaffolded = lambda wc: collect(rules.combine_and_index_multipart_asms.output.fa,species=wc.species,assembly="scaffolded"),
+#         purged = rules.combine_erroneously_purged_per_species.output.fa,
+#     resources:
+#         mem_mb=64000,
+#         cpus_per_task=12,
+#         runtime=10,
+#     threads:
+#         12
+#     output:
+#         gfa = "results/erroneous_purges/{species}.all.erroneously-purged.vs_scaffolded.gfa",
+#     shell:
+#         """
+#         minigraph -cxggs -N1 -t{threads} {input.scaffolded} {input.purged} > {output.gfa}
+#         """
 
 rule minimap2_erroneously_purged_vs_scaffolded:
     input:
