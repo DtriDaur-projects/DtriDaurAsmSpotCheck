@@ -18,4 +18,5 @@ rule all:
         collect(rules.combine_erroneously_purged_and_scaffolded.output,species=["daur","dtri"]),
         collect(rules.quast_lg.output,species=["daur","dtri"]),
         collect(rules.mosdepth_for_mf_coverage.output,species=["daur","dtri"],library=["hifi","fem_ont"]),
-        collect(rules.whokaryote.output,species=["daur","dtri"]),
+        collect(rules.get_non_prok.output,species=["daur","dtri"]),
+    

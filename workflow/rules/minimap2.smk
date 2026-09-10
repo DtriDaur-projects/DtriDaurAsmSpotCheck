@@ -4,8 +4,8 @@ rule minimap2:
         ref = rules.combine_erroneously_purged_and_scaffolded.output.fa,
     output:
         sam = temp("results/minimap2/{species}.{library}.addback.sam"),
-        bam = "results/minimap2/{species}.{library}.addback.bam",
-        bai = "results/minimap2/{species}.{library}.addback.bam.bai"
+        bam = temp("results/minimap2/{species}.{library}.addback.bam"),
+        bai = temp("results/minimap2/{species}.{library}.addback.bam.bai")
     resources:
         mem_mb=32000,
         runtime=120,

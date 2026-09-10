@@ -23,3 +23,9 @@ snakemake-executor-plugin-slurm = ">=2.7.1,<3"
 bioconductor-plyranges = ">=1.30.1,<2"
 odgi = ">=0.9.4,<0.10"
 mosdepth = ">=0.3.14,<0.4"
+
+[feature.whokaryote.dependencies]
+whokaryote = "==1.1.2"
+
+[environments]
+whokaryote = { features = ["whokaryote"], no-default-feature = true}
